@@ -2,6 +2,10 @@
 
 ```
 ~/.config/itchclaim/users
+
+```
+```
+kate ~/.config/itchclaim/users/session-alphaxleonidas.json
 ```
 
 
