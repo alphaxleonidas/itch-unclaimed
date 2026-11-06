@@ -12,6 +12,9 @@ kate ~/.config/itchclaim/users/session-alphaxleonidas.json
 
 [GameListJson](https://itchclaim.tmbpeter.com/api/active.json)
 
+## Itch Free Bundles
+`https://itch.io/b/3955/itching-for-games-3`
+
 ## List
 
 
