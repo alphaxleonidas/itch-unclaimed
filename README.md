@@ -5,7 +5,8 @@
 
 ```
 ```
-kate ~/.config/itchclaim/users/session-alphaxleonidas.json
+kate ~/.config/itchclaim/users/session-*.json
+
 ```
 
 [ItchClaim](https://github.com/Smart123s/ItchClaim)
