@@ -11,6 +11,9 @@ kate ~/.config/itchclaim/users/session-*.json
 ```
 curl -iL --max-time 10 https://itchclaim.tmbpeter.com/api/active.json | tail -n 50
 ```
+```
+powershell -Command "curl.exe -iL --max-time 10 https://itchclaim.tmbpeter.com/api/active.json | Select-Object -Last 50"
+```
 
 [ItchClaim](https://github.com/Smart123s/ItchClaim)
 
