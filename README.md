@@ -17,6 +17,7 @@ start "" "%USERPROFILE%\AppData\Local\ItchClaim\users\session-*.json"
 ```
 Invoke-Item "$env:USERPROFILE\AppData\Local\ItchClaim\users\session-*.json"
 ```
+Game List Json:
 ```
 curl -iL --max-time 10 https://itchclaim.tmbpeter.com/api/active.json | tail -n 50
 ```
